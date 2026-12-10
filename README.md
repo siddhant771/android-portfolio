@@ -6,11 +6,12 @@ I enjoy building Android products with Kotlin and Jetpack Compose, and engineeri
 
 ## Featured work
 
-1. **PaisaPulse Ledger** — Android personal finance app published on Google Play. Its categorization backend has been migrated from FastAPI to Java Spring Boot. [Repository](https://github.com/siddhant771/PaisaPulse-Ledger) · [Google Play](https://play.google.com/store/apps/details?id=com.siddhant.paisapulse)
-2. **API Gateway – GateKeeper** — Custom Spring Boot API Gateway with dynamic routing, Spring Security/JWT, Redis rate limiting, Kafka analytics events, MySQL and MongoDB. [Repository](https://github.com/siddhant771/API-Gateway)
-3. **FinCart – Personal Finance REST API** — Spring Boot REST API with JWT authentication, PostgreSQL, JPA/Hibernate, validation and Docker Compose. [Repository](https://github.com/siddhant771/fincart-backendjava)
-4. **DevPulse AI** — Android project. [Repository](https://github.com/SETHROLLINSISMYGOAT/DevPulse)
-5. **StudyMate AI** — Android learning companion project. [Repository](https://github.com/SETHROLLINSISMYGOAT/StudyMateAI)
+1. **PlacementPilot AI** — AI-powered interview preparation platform for college students. Generates five role/topic-specific questions per session and evaluates answers with scores, strengths, missing concepts, improved answers and recommendations. Android app built with Kotlin and Jetpack Compose, backed by Spring Boot, Spring Security/JWT and PostgreSQL, with Google Gemini API integration. [Repository](https://github.com/siddhant771/PlacementPilot)
+2. **PaisaPulse Ledger** — Android personal finance app published on Google Play. Its categorization backend has been migrated from FastAPI to Java Spring Boot. [Repository](https://github.com/siddhant771/PaisaPulse-Ledger) · [Google Play](https://play.google.com/store/apps/details?id=com.siddhant.paisapulse)
+3. **API Gateway – GateKeeper** — Custom Spring Boot API Gateway with dynamic routing, Spring Security/JWT, Redis rate limiting, Kafka analytics events, MySQL and MongoDB. [Repository](https://github.com/siddhant771/API-Gateway)
+4. **FinCart – Personal Finance REST API** — Spring Boot REST API with JWT authentication, PostgreSQL, JPA/Hibernate, validation and Docker Compose. [Repository](https://github.com/siddhant771/fincart-backendjava)
+5. **DevPulse AI** — Android project. [Repository](https://github.com/SETHROLLINSISMYGOAT/DevPulse)
+6. **StudyMate AI** — Android learning companion project. [Repository](https://github.com/SETHROLLINSISMYGOAT/StudyMateAI)
 
 **Currently building:** LifeQuest, a gamified productivity and self-improvement Android app.
 
@@ -31,7 +32,7 @@ I enjoy building Android products with Kotlin and Jetpack Compose, and engineeri
 
 **Data & infrastructure:** PostgreSQL, MySQL, MongoDB, Redis, Apache Kafka, Firebase, Docker, Docker Compose
 
-**Tools:** Git, GitHub, Gradle, Retrofit, Postman, Insomnia
+**AI & Tools:** Google Gemini API, Postman, Insomnia, Git, GitHub, Gradle, Retrofit
 
 ## Build in public
 
