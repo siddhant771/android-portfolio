@@ -1,5 +1,25 @@
 [
   {
+    "id": "placementpilot",
+    "title": "PlacementPilot AI",
+    "type": "FEATURED · AI INTERVIEW PREPARATION",
+    "description": "An AI-powered interview preparation platform for college students targeting campus placements. Students can practise role-based and topic-specific interviews, receive five generated questions per session, and get answer evaluations with scores, strengths, missing concepts, improved answers and recommendations. The Android app connects to a secure Spring Boot backend, with PostgreSQL storing accounts and practice history.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "JWT",
+      "PostgreSQL",
+      "Kotlin",
+      "Jetpack Compose",
+      "Retrofit",
+      "Google Gemini API"
+    ],
+    "github": "https://github.com/siddhant771/PlacementPilot",
+    "playStore": "",
+    "screenshots": []
+  },
+  {
     "id": "paisapulse",
     "title": "PaisaPulse Ledger",
     "type": "FEATURED · LIVE ON GOOGLE PLAY",
