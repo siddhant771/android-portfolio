@@ -14,7 +14,7 @@
   "youtube": "https://www.youtube.com/@siddhubhaiya2881/",
   "leetcode": "",
   "lifequestGithub": "https://github.com/siddhant771/LifeQuest",
-  "lifequestDescription": "A gamified productivity and self-improvement Android app in development. The planned experience includes daily quests, XP, levels, streaks and progress tracking, built with Kotlin and Jetpack Compose, with a Java Spring Boot backend planned.",
+  "lifequestDescription": "LifeQuest is evolving into a fitness- and technology-focused daily roadmap app. It will help users organise workouts, learning goals and everyday progress in a clean, trackable format. The project is being built gradually, with more features planned over time.",
   "socialStats": {
     "instagram": {
       "url": "https://www.instagram.com/techiebhaiya128/",
@@ -31,10 +31,5 @@
       "count": "294",
       "label": "X followers"
     }
-  },
-  "resumeLinks": {
-    "javaBackend": "https://drive.google.com/file/d/1Ql1fH-rA0YJtWSUgyYioN-Ob46aP8j7A/view",
-    "android": "https://drive.google.com/file/d/1f9zge0vVxLwHNXEiLO3_2ub4TD2hLhq-/view?usp=sharing",
-    "aiEngineer": "https://drive.google.com/file/d/1n8U-xN2RzhsT49ajej469-yIh6GPgOtI/view?usp=drive_link"
   }
 }
