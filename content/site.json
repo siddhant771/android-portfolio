@@ -14,5 +14,27 @@
   "youtube": "https://www.youtube.com/@siddhubhaiya2881/",
   "leetcode": "",
   "lifequestGithub": "https://github.com/siddhant771/LifeQuest",
-  "lifequestDescription": "A gamified productivity and self-improvement Android app in development. The planned experience includes daily quests, XP, levels, streaks and progress tracking, built with Kotlin and Jetpack Compose, with a Java Spring Boot backend planned."
+  "lifequestDescription": "A gamified productivity and self-improvement Android app in development. The planned experience includes daily quests, XP, levels, streaks and progress tracking, built with Kotlin and Jetpack Compose, with a Java Spring Boot backend planned.",
+  "socialStats": {
+    "instagram": {
+      "url": "https://www.instagram.com/techiebhaiya128/",
+      "count": "684+",
+      "label": "Instagram followers"
+    },
+    "youtube": {
+      "url": "https://www.youtube.com/@siddhubhaiya2881",
+      "count": "264+",
+      "label": "YouTube subscribers"
+    },
+    "x": {
+      "url": "https://x.com/siddhubhaiyaa",
+      "count": "294",
+      "label": "X followers"
+    }
+  },
+  "resumeLinks": {
+    "javaBackend": "https://drive.google.com/file/d/1Ql1fH-rA0YJtWSUgyYioN-Ob46aP8j7A/view",
+    "android": "https://drive.google.com/file/d/1f9zge0vVxLwHNXEiLO3_2ub4TD2hLhq-/view?usp=sharing",
+    "aiEngineer": "https://drive.google.com/file/d/1n8U-xN2RzhsT49ajej469-yIh6GPgOtI/view?usp=drive_link"
+  }
 }
