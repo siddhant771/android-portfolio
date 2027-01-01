@@ -1,29 +1,9 @@
 [
   {
-    "id": "placementpilot",
-    "title": "PlacementPilot AI",
-    "type": "FEATURED · AI INTERVIEW PREPARATION",
-    "description": "An AI-powered interview preparation platform for college students targeting campus placements. Students can practise role-based and topic-specific interviews, receive five generated questions per session, and get answer evaluations with scores, strengths, missing concepts, improved answers and recommendations. The Android app connects to a secure Spring Boot backend, with PostgreSQL storing accounts and practice history.",
-    "technologies": [
-      "Java",
-      "Spring Boot",
-      "Spring Security",
-      "JWT",
-      "PostgreSQL",
-      "Kotlin",
-      "Jetpack Compose",
-      "Retrofit",
-      "Google Gemini API"
-    ],
-    "github": "https://github.com/siddhant771/PlacementPilot",
-    "playStore": "",
-    "screenshots": []
-  },
-  {
     "id": "paisapulse",
     "title": "PaisaPulse Ledger",
-    "type": "FEATURED · LIVE ON GOOGLE PLAY",
-    "description": "A personal finance Android app that detects banking transactions from SMS, categorizes expenses, tracks monthly budgets, visualizes spending, supports manual entries and CSV export, and protects access with a biometric lock. Built with Kotlin and Jetpack Compose, with local persistence and background processing. Its categorization backend has been migrated from FastAPI to Java Spring Boot.",
+    "type": "ANDROID · LIVE ON GOOGLE PLAY",
+    "description": "A personal finance app that detects bank transactions from SMS, categorises expenses, tracks budgets and spending, and supports manual entries, CSV export and biometric protection. Built with Kotlin and Jetpack Compose, with a Java Spring Boot backend.",
     "technologies": [
       "Kotlin",
       "Jetpack Compose",
@@ -31,10 +11,12 @@
       "Room",
       "Hilt",
       "WorkManager",
+      "Java",
       "Spring Boot",
-      "Retrofit"
+      "PostgreSQL"
     ],
     "github": "https://github.com/siddhant771/PaisaPulse-Ledger",
+    "liveApi": "https://paisapulse-ledger.onrender.com/actuator/health",
     "playStore": "https://play.google.com/store/apps/details?id=com.siddhant.paisapulse",
     "screenshots": [
       "/projects/paisapulse/screen-1.jpg",
@@ -44,10 +26,30 @@
     ]
   },
   {
+    "id": "tomatolive",
+    "title": "Tomato Live",
+    "type": "JAVA · REAL-TIME FOOD DELIVERY BACKEND",
+    "description": "A food-delivery backend with idempotent order creation, PostGIS-based nearby rider discovery, rider offer acceptance, order status management and live tracking using Server-Sent Events (SSE). Selected for Round 2 of the India AI Open Hackathon.",
+    "technologies": [
+      "Java 21",
+      "Spring Boot",
+      "PostgreSQL",
+      "PostGIS",
+      "Spring Security",
+      "JWT",
+      "SSE",
+      "Flyway",
+      "Docker"
+    ],
+    "github": "https://github.com/siddhant771/Tomtato-Live",
+    "liveApi": "https://tomato-live-backend-mxb5.onrender.com/actuator/health",
+    "screenshots": []
+  },
+  {
     "id": "gatekeeper",
     "title": "API Gateway – GateKeeper",
     "type": "JAVA · BACKEND SYSTEMS",
-    "description": "Designed a custom API Gateway with Spring Boot rather than relying on Spring Cloud Gateway. Includes an API Management Service for configuration, centralized dynamic routing through a Smart Gateway Service, and secure access with Spring Security and JWT. Redis supports rate limiting, while Apache Kafka enables asynchronous analytics events. MySQL stores API management data and MongoDB stores analytics data.",
+    "description": "A custom API Gateway built with Spring Boot, featuring centralized dynamic routing, API management, JWT-based security, Redis rate limiting and asynchronous analytics with Apache Kafka. Uses MySQL for API configuration and MongoDB for analytics.",
     "technologies": [
       "Java",
       "Spring Boot",
@@ -59,55 +61,37 @@
       "MongoDB"
     ],
     "github": "https://github.com/siddhant771/API-Gateway",
-    "playStore": "",
     "screenshots": []
   },
   {
-    "id": "fincart",
-    "title": "FinCart – Personal Finance REST API",
-    "type": "JAVA · REST API",
-    "description": "Built REST APIs for authentication and expense management with CRUD operations, pagination, sorting and category-based filtering. Implemented JWT authentication with Spring Security, BCrypt password hashing, resource-ownership checks, request validation and centralized exception handling. Uses Spring Data JPA/Hibernate with PostgreSQL and Docker Compose for reproducible local development.",
+    "id": "travelassistant",
+    "title": "AI Intern Travel Assistant",
+    "type": "AI · TOOL-CALLING CLI ASSISTANT",
+    "description": "A CLI hotel assistant powered by Gemini function calling. It uses deterministic tools to search hotel availability, calculate quotes and retrieve cancellation policies, with input validation, bounded tool rounds and execution logs.",
     "technologies": [
-      "Java",
-      "Spring Boot",
-      "Spring Security",
-      "JWT",
-      "PostgreSQL",
-      "JPA / Hibernate",
-      "Docker"
+      "Python",
+      "Google Gemini API",
+      "Function Calling",
+      "LLM Tool Use",
+      "JSON",
+      "CLI"
     ],
-    "github": "https://github.com/siddhant771/fincart-backendjava",
-    "playStore": "",
+    "github": "https://github.com/siddhant771/ai-intern-travel-assistant",
     "screenshots": []
   },
   {
     "id": "devpulse",
     "title": "DevPulse AI",
-    "type": "ANDROID · DEVELOPER TOOL",
-    "description": "An Android developer companion concept for organizing debugging notes and development workflows. See the repository for implementation details.",
+    "type": "ANDROID · AI DEVELOPER TOOL",
+    "description": "An offline-first Android developer tool that helps diagnose stack traces with Gemini and keeps debugging context organised locally using Room.",
     "technologies": [
       "Kotlin",
       "Jetpack Compose",
+      "Gemini API",
       "Room",
-      "Hilt"
+      "MVVM"
     ],
     "github": "https://github.com/SETHROLLINSISMYGOAT/DevPulse",
-    "playStore": "",
-    "screenshots": []
-  },
-  {
-    "id": "studymate",
-    "title": "StudyMate AI",
-    "type": "ANDROID · LEARNING COMPANION",
-    "description": "An Android learning companion project. Explore the repository for its current features and implementation.",
-    "technologies": [
-      "Kotlin",
-      "Jetpack Compose",
-      "MVVM",
-      "Room"
-    ],
-    "github": "https://github.com/SETHROLLINSISMYGOAT/StudyMateAI",
-    "playStore": "",
     "screenshots": []
   }
 ]
